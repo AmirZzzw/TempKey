@@ -220,5 +220,11 @@
     "key": "AMN144",
     "expirydate": "04-12-2026",
     "Allowoffline": false
+  },
+  {
+    "device_id": "ab93d2d4f2b6460b",
+    "key": "MAMAD",
+    "expirydate": "10-12-2026",
+    "Allowoffline": false
   }
 ]
