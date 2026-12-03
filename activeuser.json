@@ -232,5 +232,11 @@
     "key": "panil",
     "expirydate": "04-12-2026",
     "Allowoffline": false
+  },
+  {
+    "device_id": "92642c2db534e461",
+    "key": "AMIRali34",
+    "expirydate": "04-12-2026",
+    "Allowoffline": false
   }
 ]
