@@ -250,5 +250,11 @@
     "key": "SAEID",
     "expirydate": "05-12-2026",
     "Allowoffline": false
+  },
+  {
+    "device_id": "SAMSUNG A13",
+    "key": "Xitoo",
+    "expirydate": "05-12-2026",
+    "Allowoffline": false
   }
 ]
