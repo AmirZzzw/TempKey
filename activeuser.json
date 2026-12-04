@@ -198,42 +198,6 @@
     "Allowoffline": false
   },
   {
-    "device_id": "9041f62c96b8060d",
-    "key": "SAEID",
-    "expirydate": "05-12-2026",
-    "Allowoffline": false
-  },
-  {
-    "device_id": "SAMSUNG A13",
-    "key": "Xitoo",
-    "expirydate": "05-12-2026",
-    "Allowoffline": false
-  },
-  {
-    "device_id": "2d0c5456cdce7e0c",
-    "key": "Xzfir",
-    "expirydate": "05-12-2026",
-    "Allowoffline": false
-  },
-  {
-    "device_id": "67346d98b6dcbb53",
-    "key": "67346d98b6dcbb53",
-    "expirydate": "05-12-2026",
-    "Allowoffline": false
-  },
-  {
-    "device_id": "727bc6911a34c6ec",
-    "key": "admin1",
-    "expirydate": "05-12-2026",
-    "Allowoffline": false
-  },
-  {
-    "device_id": "e898ee16fda27846",
-    "key": "mohmdsalh",
-    "expirydate": "05-12-2026",
-    "Allowoffline": false
-  },
-  {
     "device_id": "0d95829ad991a4a8",
     "key": "Viax",
     "expirydate": "11-12-2026",
@@ -243,12 +207,6 @@
     "device_id": "7b7090da700d5ecf",
     "key": "iran",
     "expirydate": "31-12-9999",
-    "Allowoffline": false
-  },
-  {
-    "device_id": "3ac4d4e53310c63e",
-    "key": "HHHRRR",
-    "expirydate": "05-12-2026",
     "Allowoffline": false
   }
 ]
