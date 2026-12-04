@@ -268,5 +268,11 @@
     "key": "67346d98b6dcbb53",
     "expirydate": "05-12-2026",
     "Allowoffline": false
+  },
+  {
+    "device_id": "727bc6911a34c6ec",
+    "key": "admin1",
+    "expirydate": "05-12-2026",
+    "Allowoffline": false
   }
 ]
