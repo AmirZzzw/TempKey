@@ -232,5 +232,11 @@
     "key": "mohmdsalh",
     "expirydate": "05-12-2026",
     "Allowoffline": false
+  },
+  {
+    "device_id": "0d95829ad991a4a8",
+    "key": "Viax",
+    "expirydate": "11-12-2026",
+    "Allowoffline": false
   }
 ]
