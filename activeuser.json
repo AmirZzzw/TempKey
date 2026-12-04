@@ -256,5 +256,11 @@
     "key": "Xitoo",
     "expirydate": "05-12-2026",
     "Allowoffline": false
+  },
+  {
+    "device_id": "2d0c5456cdce7e0c",
+    "key": "Xzfir",
+    "expirydate": "05-12-2026",
+    "Allowoffline": false
   }
 ]
