@@ -262,5 +262,11 @@
     "key": "Xzfir",
     "expirydate": "05-12-2026",
     "Allowoffline": false
+  },
+  {
+    "device_id": "67346d98b6dcbb53",
+    "key": "67346d98b6dcbb53",
+    "expirydate": "05-12-2026",
+    "Allowoffline": false
   }
 ]
