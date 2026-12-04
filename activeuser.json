@@ -238,5 +238,11 @@
     "key": "Viax",
     "expirydate": "11-12-2026",
     "Allowoffline": false
+  },
+  {
+    "device_id": "7b7090da700d5ecf",
+    "key": "iran",
+    "expirydate": "31-12-9999",
+    "Allowoffline": false
   }
 ]
