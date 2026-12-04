@@ -244,5 +244,11 @@
     "key": "Alii",
     "expirydate": "04-12-2026",
     "Allowoffline": false
+  },
+  {
+    "device_id": "9041f62c96b8060d",
+    "key": "SAEID",
+    "expirydate": "05-12-2026",
+    "Allowoffline": false
   }
 ]
