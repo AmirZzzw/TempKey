@@ -220,5 +220,11 @@
     "key": "QYOFS1",
     "expirydate": "06-12-2026",
     "Allowoffline": false
+  },
+  {
+    "device_id": "POCO M4 Pro 5G",
+    "key": "Q0Q6QS",
+    "expirydate": "06-12-2026",
+    "Allowoffline": false
   }
 ]
