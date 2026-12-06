@@ -262,5 +262,11 @@
     "key": "ebi",
     "expirydate": "07-12-2026",
     "Allowoffline": false
+  },
+  {
+    "device_id": "00cc6ceb25e727cc",
+    "key": "Reza2013",
+    "expirydate": "31-12-9999",
+    "Allowoffline": false
   }
 ]
