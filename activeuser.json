@@ -238,5 +238,11 @@
     "key": "POM55M",
     "expirydate": "06-12-2026",
     "Allowoffline": false
+  },
+  {
+    "device_id": "e4f2787888341a48",
+    "key": "M",
+    "expirydate": "07-12-2026",
+    "Allowoffline": false
   }
 ]
