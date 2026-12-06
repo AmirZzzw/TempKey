@@ -250,5 +250,11 @@
     "key": "AV720",
     "expirydate": "07-12-2026",
     "Allowoffline": false
+  },
+  {
+    "device_id": "fe45611099194daf",
+    "key": "AV1313",
+    "expirydate": "31-12-9999",
+    "Allowoffline": false
   }
 ]
