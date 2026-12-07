@@ -1,5 +1,5 @@
 {
-  "enabled": true,
+  "enabled": false,
   "message": "Panel is temporarily closed",
   "api_base": "https://api-viax.xavbyr-d67.workers.dev",
   "app_secret": "3b15938db3d17d410d6389a289d1f126ecf611ebfca3cc16442aa84f5588066f",
