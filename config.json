@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "message": "پنل موقتاً بسته است. بعداً امتحان کن.",
+
+  "api_base":   "https://api-viax.xavbyr-d67.workers.dev",
+  "app_secret": "APP_SECRET_FROM_KEYGEN",
+  "pub_x":      "PUB_X_FROM_KEYGEN",
+  "pub_y":      "PUB_Y_FROM_KEYGEN",
+
+  "users_url":  "https://raw.githubusercontent.com/AmirZzzw/TempKey/refs/heads/main/activeuser.json",
+  "banned_url": "https://raw.githubusercontent.com/AmirZzzw/TempKey/refs/heads/main/banned.json",
+  "token_url":  "https://raw.githubusercontent.com/AmirZzzw/TempKey/refs/heads/main/token.json",
+  "chat_id":    "-1003801209314"
+}
