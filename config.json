@@ -1,12 +1,11 @@
 {
-  "enabled": false,
-  "message": "Panel is Disable",
+  "enabled": true,
+  "message": "Panel is temporarily closed",
   "api_base": "https://api-viax.xavbyr-d67.workers.dev",
   "app_secret": "3b15938db3d17d410d6389a289d1f126ecf611ebfca3cc16442aa84f5588066f",
   "pub_x": "4iwmfMCdVJuPMdd9MZ5eFvAhRvHBNXo7XWIKNZ4B9CE",
   "pub_y": "DbbFk-Ety6CJsVPChjDmj9vvLZoa38gSN_yk6rK6H0c",
   "users_url": "https://raw.githubusercontent.com/AmirZzzw/TempKey/refs/heads/main/activeuser.json",
   "banned_url": "https://raw.githubusercontent.com/AmirZzzw/TempKey/refs/heads/main/banned.json",
-  "token_url": "https://raw.githubusercontent.com/AmirZzzw/TempKey/refs/heads/main/token.json",
-  "chat_id": "-1003801209314"
+  "token_url": "https://raw.githubusercontent.com/AmirZzzw/TempKey/refs/heads/main/token.json"
 }
