@@ -238,5 +238,11 @@
     "key": "نسن",
     "expirydate": "10-12-2026",
     "Allowoffline": false
+  },
+  {
+    "device_id": "dc903640a4183a98",
+    "key": "Ruka",
+    "expirydate": "16-12-2026",
+    "Allowoffline": false
   }
 ]
