@@ -220,5 +220,11 @@
     "key": "amirr",
     "expirydate": "16-12-2026",
     "Allowoffline": false
+  },
+  {
+    "device_id": "f894b02b75532fd1",
+    "key": "Hamid",
+    "expirydate": "10-12-2026",
+    "Allowoffline": false
   }
 ]
