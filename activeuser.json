@@ -217,12 +217,6 @@
   },
   {
     "device_id": "تست",
-    "key": "تست",
-    "expirydate": "10-12-2026",
-    "Allowoffline": false
-  },
-  {
-    "device_id": "تست",
     "key": "نسن",
     "expirydate": "10-12-2026",
     "Allowoffline": false
