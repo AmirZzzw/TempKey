@@ -214,5 +214,11 @@
     "key": "Ruka",
     "expirydate": "16-12-2026",
     "Allowoffline": false
+  },
+  {
+    "device_id": "b58d4d15b384a6a4",
+    "key": "amirr",
+    "expirydate": "16-12-2026",
+    "Allowoffline": false
   }
 ]
