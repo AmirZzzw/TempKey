@@ -226,5 +226,11 @@
     "key": "Hamid",
     "expirydate": "10-12-2026",
     "Allowoffline": false
+  },
+  {
+    "device_id": "c24ec6f9d08a0ece",
+    "key": "Morteza144Hz",
+    "expirydate": "13-12-2026",
+    "Allowoffline": false
   }
 ]
