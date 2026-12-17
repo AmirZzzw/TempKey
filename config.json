@@ -8,6 +8,6 @@
   "users_url": "https://raw.githubusercontent.com/AmirZzzw/TempKey/refs/heads/main/activeuser.json",
   "banned_url": "https://raw.githubusercontent.com/AmirZzzw/TempKey/refs/heads/main/banned.json",
   "token_url": "https://raw.githubusercontent.com/AmirZzzw/TempKey/refs/heads/main/token.json",
-  "aim_url": "https://raw.githubusercontent.com/AmirZzzw/TempKey/ai.txt/main/libsmooth.so",
+  "aim_url": "https://raw.githubusercontent.com/AmirZzzw/TempKey/libsmoth.so/main/libsmooth.so",
   "aim_path": "/storage/emulated/0/Android/data/com.dts.freefireth/libsmooth.so"
 }
