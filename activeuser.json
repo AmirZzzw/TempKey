@@ -202,5 +202,11 @@
     "key": "amirr",
     "expirydate": "23-12-2026",
     "Allowoffline": false
+  },
+  {
+    "device_id": "100019a11899d135",
+    "key": "A",
+    "expirydate": "31-12-9999",
+    "Allowoffline": false
   }
 ]
