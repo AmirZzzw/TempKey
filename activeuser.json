@@ -220,5 +220,11 @@
     "key": "f1346a3cfef269eb",
     "expirydate": "20-12-2026",
     "Allowoffline": false
+  },
+  {
+    "device_id": "c8fe96eb8f5c3d16",
+    "key": "B",
+    "expirydate": "20-12-2026",
+    "Allowoffline": false
   }
 ]
