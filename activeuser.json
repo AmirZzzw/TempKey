@@ -238,5 +238,11 @@
     "key": "Vesam.1390",
     "expirydate": "20-12-2026",
     "Allowoffline": false
+  },
+  {
+    "device_id": "mamad",
+    "key": "874dc05819f7dff8",
+    "expirydate": "20-12-2026",
+    "Allowoffline": false
   }
 ]
