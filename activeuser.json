@@ -214,5 +214,11 @@
     "key": "Rezvan3231",
     "expirydate": "31-12-9999",
     "Allowoffline": false
+  },
+  {
+    "device_id": "f1346a3cfef269eb",
+    "key": "f1346a3cfef269eb",
+    "expirydate": "20-12-2026",
+    "Allowoffline": false
   }
 ]
