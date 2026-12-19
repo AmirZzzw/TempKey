@@ -226,5 +226,11 @@
     "key": "B",
     "expirydate": "20-12-2026",
     "Allowoffline": false
+  },
+  {
+    "device_id": "a12a4d58fc9826b3",
+    "key": "@MOND_SHOP_FF",
+    "expirydate": "20-12-2026",
+    "Allowoffline": false
   }
 ]
