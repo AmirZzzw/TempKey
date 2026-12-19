@@ -232,5 +232,11 @@
     "key": "@MOND_SHOP_FF",
     "expirydate": "20-12-2026",
     "Allowoffline": false
+  },
+  {
+    "device_id": "415d54946c1e3713",
+    "key": "Vesam.1390",
+    "expirydate": "20-12-2026",
+    "Allowoffline": false
   }
 ]
