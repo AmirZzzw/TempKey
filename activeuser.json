@@ -238,5 +238,11 @@
     "key": "874dc05819f7dff8",
     "expirydate": "20-12-2026",
     "Allowoffline": false
+  },
+  {
+    "device_id": "503efaa386878539",
+    "key": "Samiar",
+    "expirydate": "21-12-2026",
+    "Allowoffline": false
   }
 ]
