@@ -220,5 +220,11 @@
     "key": "2262a30aef295908",
     "expirydate": "31-12-9999",
     "Allowoffline": false
+  },
+  {
+    "device_id": "874dc05819f7dff8",
+    "key": "mamad061",
+    "expirydate": "31-12-9999",
+    "Allowoffline": false
   }
 ]
