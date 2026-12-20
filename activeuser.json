@@ -244,5 +244,11 @@
     "key": "mamad PANEL",
     "expirydate": "31-12-9999",
     "Allowoffline": false
+  },
+  {
+    "device_id": "874dc05819f7dff8",
+    "key": "MAMAD",
+    "expirydate": "21-12-2026",
+    "Allowoffline": false
   }
 ]
