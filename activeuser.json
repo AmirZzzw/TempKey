@@ -232,5 +232,11 @@
     "key": "parsa",
     "expirydate": "31-12-9999",
     "Allowoffline": false
+  },
+  {
+    "device_id": "83607501d9e2c4e4",
+    "key": "ebrahim",
+    "expirydate": "29-12-2026",
+    "Allowoffline": false
   }
 ]
