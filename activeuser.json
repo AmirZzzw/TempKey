@@ -238,5 +238,11 @@
     "key": "ebrahim",
     "expirydate": "29-12-2026",
     "Allowoffline": false
+  },
+  {
+    "device_id": "773dbdfebf491868",
+    "key": "MAHDI1234",
+    "expirydate": "24-12-2026",
+    "Allowoffline": false
   }
 ]
