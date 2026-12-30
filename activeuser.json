@@ -244,5 +244,11 @@
     "key": "MAHDI1234",
     "expirydate": "24-12-2026",
     "Allowoffline": false
+  },
+  {
+    "device_id": "0a1c335171281304",
+    "key": "9123919833",
+    "expirydate": "31-12-2026",
+    "Allowoffline": false
   }
 ]
